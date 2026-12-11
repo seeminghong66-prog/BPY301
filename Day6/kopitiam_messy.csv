@@ -1,0 +1,94 @@
+Date, Outlet Name,Drink,Cups Sold,Price (RM)
+2026-10-01,ss2 ,Kopi,88,2.2
+01/10/2026,SS2,teh ,81,2.0
+2026-10-01,SS2,Milo,56,2.8
+2026-10-01,Bangsar,Kopi,85,RM2.20
+2026-10-01,Bangsar,Teh,94,2.0
+01/10/2026,Bangsar,Milo,51,2.8
+2026-10-01,Cheras,Kopi,95,2.2
+2026-10-01,Cheras Kopitiam,teh ,76,2.0
+2026-10-01,Cheras,Milo,53,2.8
+02/10/2026,SS2,Kopi,105,2.2
+2026-10-02,ss2 ,Teh,N/A,2.0
+2026-10-02,SS2,Milo,59,RM2.80
+2026-10-02,BANGSAR,Kopi,88,2.2
+02/10/2026,Bangsar,teh ,85,2.0
+2026-10-02,Bangsar,Milo,63,2.8
+2026-10-02,Cheras,Kopi,85,2.2
+2026-10-02,Cheras,Teh,85,2.0
+02/10/2026,Cheras,Milo,61,2.8
+2026-10-03,SS2,Kopi,114,2.2
+2026-10-03,SS2,teh ,93,RM2.00
+2026-10-03,SS2,teh ,93,RM2.00
+2026-10-03,ss2 ,Milo,84,2.8
+03/10/2026,Bangsar,Kopi,101,2.2
+2026-10-03,Bangsar,Teh,117,2.0
+2026-10-03,Bangsar,Milo,91,2.8
+2026-10-03,Cheras,Kopi,126,2.2
+03/10/2026,Cheras,teh ,90,2.0
+2026-10-03,Cheras,Milo,95,2.8
+2026-10-04,SS2,Kopi,130,RM2.20
+2026-10-04,SS2,Teh,108,2.0
+04/10/2026,SS2,Milo,90,2.8
+2026-10-04,BANGSAR,Kopi,123,2.2
+2026-10-04,Bangsar,teh ,114,2.0
+2026-10-04,Bangsar,Milo,69,2.8
+04/10/2026,Cheras,Kopi,,2.2
+2026-10-04,Cheras,Teh,98,2.0
+2026-10-04,Cheras Kopitiam,Milo,71,RM2.80
+2026-10-05,SS2,Kopi,91,2.2
+05/10/2026,SS2,teh ,91,2.0
+2026-10-05,SS2,Milo,63,2.8
+,,,,
+2026-10-05,Bangsar,Kopi,88,2.2
+2026-10-05,Bangsar,Teh,81,2.0
+05/10/2026,Bangsar,Milo,59,2.8
+2026-10-05,Cheras Kopitiam,Kopi,98,2.2
+2026-10-05,Cheras,teh ,68,RM2.00
+2026-10-05,Cheras,Milo,64,2.8
+06/10/2026,ss2 ,Kopi,80,2.2
+2026-10-06,SS2,Teh,82,2.0
+2026-10-06,SS2,Milo,-55,2.8
+2026-10-06,BANGSAR,Kopi,101,2.2
+06/10/2026,Bangsar,teh ,88,2.0
+2026-10-06,Bangsar,Milo,45,2.8
+2026-10-06,Cheras,Kopi,91,RM2.20
+2026-10-06,Cheras,Teh,66,2.0
+06/10/2026,Cheras,Milo,43,2.8
+06/10/2026,Cheras,Milo,43,2.8
+2026-10-07,SS2,Kopi,89,2.2
+2026-10-07,ss2 ,teh ,91,2.0
+2026-10-07,SS2,Milo,46,2.8
+07/10/2026,Bangsar,Kopi,79,2.2
+2026-10-07,Bangsar,Teh,94,2.0
+2026-10-07,Bangsar,Milo,53,RM2.80
+2026-10-07,Cheras,Kopi,78,2.2
+07/10/2026,Cheras,teh ,83,
+2026-10-07,Cheras,Milo,50,2.8
+2026-10-08,SS2,Kopi,84,2.2
+2026-10-08,SS2,Teh,78,2.0
+08/10/2026,ss2 ,Milo,52,2.8
+2026-10-08,BANGSAR,Kopi,100,2.2
+2026-10-08,Bangsar,teh ,92,RM2.00
+2026-10-08,Bangsar,Milo,48,2.8
+08/10/2026,Cheras,Kopi,89,2.2
+2026-10-08,Cheras Kopitiam,Teh,85,2.0
+2026-10-08,Cheras,Milo,56,2.8
+2026-10-09,SS2,Kopi,92,
+09/10/2026,SS2,teh ,95,2.0
+2026-10-09,SS2,Milo,47,2.8
+2026-10-09,Bangsar,Kopi,83,RM2.20
+2026-10-09,Bangsar,Teh,88,2.0
+09/10/2026,Bangsar,Milo,67,2.8
+2026-10-09,Cheras,Kopi,87,2.2
+2026-10-09,Cheras,teh ,76,2.0
+2026-10-09,Cheras,Milo,64,2.8
+10/10/2026,SS2,Kopi,109,2.2
+2026-10-10,SS2,Teh,104,2.0
+2026-10-10,SS2,Milo,92,RM2.80
+2026-10-10,BANGSAR,Kopi,111,2.2
+10/10/2026,Bangsar,teh ,92,2.0
+2026-10-10,Bangsar,Milo,81,2.8
+2026-10-10,Cheras,Kopi,126,2.2
+2026-10-10,Cheras,Teh,115,2.0
+10/10/2026,Cheras,Milo,90,2.8
