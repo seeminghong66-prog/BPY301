@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+{% if found %}
+<h1>{{ name }}</h1>
+<p>Money left each month: RM {{ "{:,.0f}".format(left) }}</p>
+{% else %}
+<h1>No state called {{name}}</h1>
+{% endif %}
+{% endblock %}

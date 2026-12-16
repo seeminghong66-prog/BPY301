@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Summary{% endblock %}
+{% block content %}
+<h1>2024: money left each month(RM)</h1>
+<table>
+    <tr><th>State</th><th>Income</th><th>Spent</th><th>Left</th></tr>
+    {% for row in rows %}
+    <tr>
+        <td>{{ row.state }}</td>
+        <td>{{ "{:,.0f}".format(row.income_mean) }}</td>
+        <td>{{ "{:,.0f}".format(row.expenditure_mean) }}</td>
+        <td>{{ "{:,.0f}".format(row.left_over) }}</td>
+
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}
