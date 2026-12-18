@@ -1,0 +1,2 @@
+Copy your own a1_analysis_ready.csv from Assignment 1 into this data folder.
+The app reads it every time it starts. Do not change the CSV by hand.
