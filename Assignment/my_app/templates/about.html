@@ -1,9 +1,68 @@
+
 {% extends "base.html" %}
 
-{% block title %}Home {% endblock %}
+{% block title %}About - Birth Insight App{% endblock %}
 
 {% block content %}
-<h1>About</h1>
-<p></p>
+
+<div class="container">
+    <h1>About This Application</h1>
+
+    <p>
+        This application is designed for State Education Department
+        planners for exploring birth trends and identifying changes in
+        future Year 1 student numbers across states.
+    </p>
+
+    <h3>Data Source</h3>
+
+    <p>
+        Data source: OpenDOSM. The application uses the
+        a1_analysis_ready.csv dataset prepared in Assignment 1.
+    </p>
+
+    <h3>Created By</h3>
+
+    <p>See Ming Hong</p>
+ 
+<h3>AI Use Declaration</h3>
+
+<table>
+    <thead>
+        <tr>
+            <th>Date</th>
+            <th>Tool</th>
+            <th>What AI Helped With</th>
+            <th>How I Checked It</th>
+        </tr>
+    </thead>
+
+    <tbody>        
+        <tr>
+            <td>21 Dec 2026</td>
+            <td>ChatGPT</td>
+            <td>Explaining SQLite database creation and file management.</td>
+            <td>Deleted the database and tested whether the app recreated it.</td>
+        </tr>
+
+        <tr>
+            <td>21 Dec 2026</td>
+            <td>ChatGPT</td>
+            <td>Troubleshooting Python imports and Pylance warnings.</td>
+            <td>Ran uv sync and tested the required package imports.</td>
+        </tr>
+
+        <tr>
+            <td>21 Dec 2026</td>
+            <td>ChatGPT</td>
+            <td>Checking project structure and assignment requirements.</td>
+            <td>Compared the application against the assignment brief.</td>
+        </tr>
+
+    </tbody>
+</table>
+
+
+</div>
 
 {% endblock %}

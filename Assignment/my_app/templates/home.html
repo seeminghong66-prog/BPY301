@@ -1,9 +1,28 @@
+
 {% extends "base.html" %}
 
-{% block title %}Home {% endblock %}
+{% block title %}Home - Birth Insight App{% endblock %}
 
 {% block content %}
-<h1>Home</h1>
-<p>This app is for the manager and it answer </p>
-{{ table | safe}}
+
+<div class="container">
+    <h1>Welcome to the Birth Insight App</h1>
+
+    <p>
+        This application is designed for managers and planners in the State Education Department. 
+        It helps identify which states may need fewer new Year 1 places by 
+        comparing birth numbers in 2019 and 2025.
+    </p>
+
+    <p>
+        You can compare birth figures, view state-level trends,
+        and discover changes in birth numbers over time.
+    </p>
+
+    <div class="buttons">
+        <a href="/summary" class="button">View Summary</a>
+        <a href="/state" class="button">Explore States</a>
+    </div>
+</div>
+
 {% endblock %}

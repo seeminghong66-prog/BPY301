@@ -1,9 +1,48 @@
+
 {% extends "base.html" %}
 
-{% block title %}Home {% endblock %}
+{% block title %}Summary - Birth Insight App{% endblock %}
 
 {% block content %}
-<h1>Summary</h1>
-<p> </p>
+
+<div class="container">
+    <h1>Birth Summary (2019–2025)</h1>
+
+    <div class="insight">
+        <h3>Key Insight</h3>
+        <p>{{ insight }}</p>
+    </div>
+
+    <h2>Birth Comparison by State</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>State</th>
+                <th>Births (2019)</th>
+                <th>Births (2025)</th>
+                <th>Change</th>
+                <th>Percentage Change (%)</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% for row in records %}
+            <tr>
+                <td>{{ row.state }}</td>
+                <td>{{ "{:,.0f}".format(row.births_2019) }}</td>
+                <td>{{ "{:,.0f}".format(row.births_2025) }}</td>               
+                <td>{{ "{:,.0f}".format(row.change) }}</td>
+                {% if row.pct_change > 0 %}
+                <td style="color: green">{{ "{:,.0f}".format(row.pct_change) }}%</td>
+                {% else %}
+                <td style="color: red">{{ "{:,.0f}".format(row.pct_change) }}%</td>
+                {% endif %}
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+</div>
 
 {% endblock %}

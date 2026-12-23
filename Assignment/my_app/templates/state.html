@@ -1,0 +1,58 @@
+
+{% extends "base.html" %}
+
+{% block title %}State Analysis - Birth Insight App{% endblock %}
+
+{% block content %}
+
+<div class="container">
+
+    <h1>State Birth Analysis</h1>
+
+    <p>Select a state to explore its birth trends.</p>
+
+    <form action="/state" method="GET">
+
+        <label for="name">Choose a state:</label>
+
+        <select name="name" id="name">
+
+            {% for state in states %}
+            <option value="{{ state }}"
+                {% if state == selected_state %}selected{% endif %}>
+                {{ state }}
+            </option>
+            {% endfor %}
+
+        </select>
+
+        <button type="submit">View Analysis</button>
+
+    </form>
+
+    {% if error %}
+
+        <p class="error">{{ error }}</p>
+
+    {% endif %}
+
+    {% if chart %}
+
+        <div class="insight">
+            <h3>Key Insight</h3>
+            <p>{{ insight }}</p>
+        </div>
+
+        <h2>Birth Trend Chart</h2>
+
+        <img
+            src="data:image/png;base64,{{ chart }}"
+            alt="Birth trend chart"
+            class="chart"
+        >
+
+    {% endif %}
+
+</div>
+
+{% endblock %}
