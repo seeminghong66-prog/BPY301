@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Welcome to Kopitiam Sales Dashboard</h2>
+
+<p>
+    This application displays daily coffee sales
+    across three kopitiam outlets.
+</p>
+
+<p>Choose an outlet to explore its sales.</p>
+
+<ul>
+    <li><a href="/outlet?name=SS2">SS2</a></li>
+    <li><a href="/outlet?name=Bangsar">Bangsar</a></li>
+    <li><a href="/outlet?name=Cheras">Cheras</a></li>
+</ul>
+
+{% endblock %}

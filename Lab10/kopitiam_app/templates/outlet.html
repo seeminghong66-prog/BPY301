@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block content %}
+<a href="/">Return to Home</a>
+<h2>{{ selected_outlet }} Outlet</h2>
+
+{% if error %}
+
+    <p>No outlet called {{ selected_outlet }}.</p>
+
+{% else %}
+
+    <h3>Daily Cups Sold</h3>
+
+    <img
+        src="data:image/png;base64,{{ chart }}"
+        alt="Daily cups chart"
+        style="width: 100%; max-width: 900px;"
+    >
+
+    <table>
+        <tr>
+            <th>Date</th>
+            <th>Temperature</th>
+            <th>Promotion</th>
+            <th>Cups</th>
+        </tr>
+
+        {% for row in data %}
+        <tr>
+            <td>{{ row.date }}</td>
+            <td>{{ row.temp_c }}</td>
+            <td>{{ row.promo }}</td>
+            <td>{{ row.cups }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+{% endif %}
+{% endblock %}
